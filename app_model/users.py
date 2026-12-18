@@ -65,8 +65,9 @@ def register_user(conn, username, password):
     username = username.strip()
     if username == "":
         return False, "Username cannot be empty."
-    if len(password) < 8:
-        return False, "Password must be at least 8 characters."
+    
+    if len(password) < 10:
+        return False, "Password must be at least 10 characters."
     try:
         add_user(conn, username, generate_hash(password))
     except sqlite3.IntegrityError:          # the UNIQUE rule on username

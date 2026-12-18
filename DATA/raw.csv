@@ -1,4 +1,35 @@
 time,place,mag,mag_type,depth_km,tsunami
+2026-12-18 08:28:38,"142 km NE of Chalkyitsik, Alaska",4.1,ml,10.0,0
+2026-12-18 07:34:48,"2 km SW of Fuig, Puerto Rico",3.08,md,6.91,0
+2026-12-18 07:06:48,"76 km SSW of Ende, Indonesia",5.9,mww,104.467,0
+2026-12-18 06:52:10,south of the Fiji Islands,4.6,mb,523.549,0
+2026-12-18 06:43:03,"48 km WNW of Nanwalek, Alaska",2.5,ml,90.4,0
+2026-12-18 05:25:50,"59 km N of Chickaloon, Alaska",2.7,ml,23.4,0
+2026-12-18 05:01:48,"7 km ESE of La Parguera, Puerto Rico",2.94,md,11.88,0
+2026-12-18 04:21:35,"98 km WNW of Kirakira, Solomon Islands",4.8,mb,59.617,0
+2026-12-18 03:45:23,"52 km ENE of Ossora, Russia",5.2,mww,10.0,0
+2026-12-18 03:40:32,"238 km SE of Chiniak, Alaska",3.1,ml,16.083,0
+2026-12-18 03:11:21,"59 km ENE of Ossora, Russia",5.2,mww,10.0,0
+2026-12-18 03:09:19,"141 km NE of Chalkyitsik, Alaska",2.7,ml,5.0,0
+2026-12-18 03:06:40,"13 km ENE of Old Harbor, Alaska",2.5,ml,32.3,0
+2026-12-18 02:28:04,"19 km SSE of Port Graham, Alaska",2.5,ml,32.7,0
+2026-12-18 02:17:28,"136 km NE of Chalkyitsik, Alaska",2.6,ml,10.0,0
+2026-12-18 01:40:56,"277 km SSW of Ambon, Indonesia",4.5,mb,10.0,0
+2026-12-17 22:45:20,"Rat Islands, Aleutian Islands, Alaska",3.8,ml,7.8,0
+2026-12-17 22:40:47,"8 km SSW of Holtville, CA",2.56,ml,15.55,0
+2026-12-17 21:50:17,"48 km S of Santa Isabel, Puerto Rico",2.79,md,29.23,0
+2026-12-17 18:57:20,South Sandwich Islands region,4.8,mb,103.648,0
+2026-12-17 17:43:15,"71 km SSE of Perryville, Alaska",2.8,ml,11.1,0
+2026-12-17 17:10:18,"73 km WSW of Nanwalek, Alaska",3.3,ml,73.2,0
+2026-12-17 16:53:14,"Bonin Islands, Japan region",4.5,mb,511.107,0
+2026-12-17 16:26:51,"48 km NNE of Petersville, Alaska",3.9,ml,95.5,0
+2026-12-17 15:42:26,"94 km N of Ruteng, Indonesia",4.8,mb,10.0,0
+2026-12-17 15:00:33,"16 km WSW of Big Lake, Alaska",2.9,ml,51.4,0
+2026-12-17 14:50:41,"98 km SSE of Perryville, Alaska",3.0,ml,5.0,0
+2026-12-17 14:36:57,"80 km N of Ruteng, Indonesia",5.1,mb,13.121,0
+2026-12-17 13:16:15,"138 km SSE of Perryville, Alaska",3.6,ml,2.6,0
+2026-12-17 12:58:50,"140 km SSE of Perryville, Alaska",4.0,ml,8.1,0
+2026-12-17 12:07:06,"93 km S of Adak, Alaska",4.1,ml,10.2,0
 2026-12-17 11:39:22,"88 km SSE of Perryville, Alaska",3.0,ml,5.0,0
 2026-12-17 10:48:08,"60 km W of Nanwalek, Alaska",2.5,ml,83.6,0
 2026-12-17 10:26:24,"84 km WNW of Karluk, Alaska",2.9,ml,38.3,0
@@ -51,14 +82,18 @@ time,place,mag,mag_type,depth_km,tsunami
 2026-12-16 04:53:17,"150 km ENE of Santa Cruz das Flores, Portugal",5.0,mb,10.0,0
 2026-12-16 03:45:50,"231 km SE of Chiniak, Alaska",3.4,ml,5.0,0
 2026-12-16 03:43:25,south of the Fiji Islands,4.3,mb,597.756,0
-2026-12-16 03:30:01,"226 km SE of Chiniak, Alaska",3.5,ml,5.0,0
-2026-12-16 02:54:41,"38 km SSW of Skwentna, Alaska",2.7,ml,101.5,0
+2026-12-16 03:30:01,"233 km SE of Chiniak, Alaska",3.6,ml,14.3,0
+2026-12-16 02:54:41,"38 km SSW of Skwentna, Alaska",2.8,ml,100.6,0
 2026-12-16 02:43:53,"120 km WSW of Santiago de Cao, Peru",4.5,mb,35.0,0
 2026-12-16 02:40:26,"69 km NNW of San Antonio, Puerto Rico",3.21,md,8.66,0
 2026-12-16 02:36:44,"237 km ENE of Lospalos, Timor Leste",4.4,mb,70.731,0
-2026-12-16 02:24:30,"119 km SE of Chignik, Alaska",2.9,ml,8.9,0
+2026-12-16 02:24:30,"117 km SE of Chignik, Alaska",2.9,ml,6.6,0
 2026-12-16 02:03:39,south of the Fiji Islands,4.5,mb,532.149,0
+2026-12-16 02:02:53,"70 km S of Akutan, Alaska",3.3,ml,20.1,0
+2026-12-16 01:38:44,"33 km SW of Akhiok, Alaska",2.5,ml,1.2,0
+2026-12-16 01:06:24,"64 km W of Tyonek, Alaska",2.6,ml,112.9,0
 2026-12-16 01:00:48,"Bonin Islands, Japan region",5.7,mww,567.115,0
+2026-12-16 00:54:45,"277 km ESE of Attu Station, Alaska",3.6,ml,5.0,0
 2026-12-16 00:30:25,"225 km SE of Chiniak, Alaska",2.9,ml,10.0,0
 2026-12-15 23:37:15,"10 km ESE of Willow, Alaska",2.5,ml,9.9,0
 2026-12-15 23:09:13,"100 km SE of Ugashik, Alaska",2.7,ml,5.0,0
@@ -77,30 +112,46 @@ time,place,mag,mag_type,depth_km,tsunami
 2026-12-15 17:52:06,"Bonin Islands, Japan region",4.8,mww,10.0,0
 2026-12-15 17:50:56,"48 km SE of Boyuibe, Bolivia",4.5,mb,556.13,0
 2026-12-15 17:36:00,"12 km NNW of Guffey, Colorado",2.5,ml,5.0,0
+2026-12-15 16:51:35,"201 km SSE of Sand Point, Alaska",3.5,ml,37.3,0
+2026-12-15 16:38:34,"92 km S of Adak, Alaska",3.8,ml,10.9,0
 2026-12-15 15:26:45,"40 km W of Palaióchora, Greece",4.5,mb,48.9,0
 2026-12-15 14:11:57,South Sandwich Islands region,5.2,mb,113.689,0
 2026-12-15 14:05:26,"271 km SSW of Pagar Alam, Indonesia",4.9,mb,10.0,0
 2026-12-15 13:40:26,"12 km WNW of Kalaoa, Hawaii",2.96,ml,11.15,0
+2026-12-15 13:26:12,"238 km WSW of Adak, Alaska",2.7,ml,10.8,0
 2026-12-15 13:11:51,"3 km WNW of Nuing, Philippines",4.9,mb,53.597,0
 2026-12-15 13:01:21,"6 km NW of Sarangani, Philippines",4.7,mb,10.769,0
+2026-12-15 12:19:39,"19 km SE of Atka, Alaska",2.8,ml,23.7,0
 2026-12-15 12:18:42,"23 km ENE of Golfo de Santa Clara, Mexico",3.0,ml,10.0,0
 2026-12-15 12:18:06,"156 km S of False Pass, Alaska",4.1,mb,24.128,0
+2026-12-15 11:58:57,"88 km SSW of Unalaska, Alaska",2.8,ml,29.3,0
 2026-12-15 11:21:24,"10 km SE of Deering, Alaska",3.2,ml,5.0,0
 2026-12-15 11:21:21,"226 km W of Port McNeill, Canada",4.0,mb,10.0,0
 2026-12-15 09:51:31,"42 km SSE of Adak, Alaska",4.3,mb,52.078,0
-2026-12-15 09:21:12,"27 km SW of Anchor Point, Alaska",2.5,ml,71.6,0
+2026-12-15 09:21:12,"27 km SW of Anchor Point, Alaska",2.5,ml,72.1,0
 2026-12-15 08:58:50,"11 km NNW of Guffey, Colorado",3.1,ml,5.0,0
-2026-12-15 08:52:55,"45 km ENE of Pedro Bay, Alaska",2.5,ml,150.5,0
+2026-12-15 08:52:55,"43 km ENE of Pedro Bay, Alaska",2.7,ml,149.1,0
+2026-12-15 08:40:59,"75 km SE of Unalaska, Alaska",2.7,ml,25.6,0
+2026-12-15 08:17:54,"282 km WSW of Adak, Alaska",3.5,ml,1.6,0
 2026-12-15 08:08:11,"48 km E of Ossora, Russia",4.8,mb,27.735,0
+2026-12-15 07:58:07,"70 km SSW of Adak, Alaska",2.6,ml,34.4,0
 2026-12-15 06:43:48,"97 km WSW of Abra Pampa, Argentina",4.6,mb,235.282,0
 2026-12-15 06:21:57,"52 km ENE of Ossora, Russia",5.3,mww,10.0,0
+2026-12-15 06:12:49,"191 km SSE of Unalaska, Alaska",3.2,ml,17.8,0
+2026-12-15 05:46:51,"141 km SW of Adak, Alaska",4.1,ml,7.2,0
+2026-12-15 05:16:26,"233 km W of Adak, Alaska",2.7,ml,11.9,0
 2026-12-15 05:15:06,"125 km WNW of Ternate, Indonesia",4.7,mb,39.524,0
 2026-12-15 04:55:38,"27 km N of Murghob, Tajikistan",4.3,mb,142.531,0
+2026-12-15 03:57:37,"186 km SW of Nikolski, Alaska",3.4,ml,4.9,0
+2026-12-15 03:42:26,"269 km WSW of Adak, Alaska",3.4,ml,11.3,0
+2026-12-15 03:33:25,"9 km NW of Minto, Alaska",2.5,ml,9.0,0
 2026-12-15 02:54:13,"68 km E of Ossora, Russia",4.8,mb,10.0,0
 2026-12-15 02:25:40,"14 km W of Sarangani, Philippines",4.7,mb,77.804,0
 2026-12-15 02:19:59,"161 km ESE of Taira, Japan",4.7,mww,10.0,0
-2026-12-15 01:49:45,"90 km NNW of Aleneva, Alaska",3.3,ml,82.6,0
-2026-12-15 00:25:24,"17 km NNW of Hope, Alaska",2.5,ml,37.7,0
+2026-12-15 01:49:45,"90 km NNW of Aleneva, Alaska",3.4,ml,83.1,0
+2026-12-15 01:02:29,"Rat Islands, Aleutian Islands, Alaska",3.4,ml,9.2,0
+2026-12-15 00:59:36,"Rat Islands, Aleutian Islands, Alaska",3.5,ml,4.3,0
+2026-12-15 00:25:24,"18 km SSE of Anchorage, Alaska",2.5,ml,38.1,0
 2026-12-14 23:42:51,"56 km ESE of Sand Point, Alaska",2.6,ml,1.3,0
 2026-12-14 23:27:46,"152 km W of Ferndale, California",3.1,ml,10.0,0
 2026-12-14 23:16:15,"292 km E of Levuka, Fiji",4.5,mb,576.089,0
@@ -186,7 +237,7 @@ time,place,mag,mag_type,depth_km,tsunami
 2026-12-13 22:06:19,"8 km NNW of Minto, Alaska",2.9,ml,6.2,0
 2026-12-13 22:03:37,"21 km ENE of Bagacay, Philippines",4.6,mb,85.829,0
 2026-12-13 21:48:32,"104 km SSE of Sand Point, Alaska",2.8,ml,24.1,0
-2026-12-13 21:13:20,"73 km ENE of Dingxi, China",5.4,mww,10.0,0
+2026-12-13 21:13:20,"74 km ENE of Dingxi, China",5.4,mww,10.0,0
 2026-12-13 20:56:10,"95 km SSE of Sand Point, Alaska",2.7,ml,6.1,0
 2026-12-13 20:49:58,"238 km WSW of Adak, Alaska",2.5,ml,14.7,0
 2026-12-13 20:47:06,"102 km S of False Pass, Alaska",2.7,ml,28.9,0
@@ -357,6 +408,7 @@ time,place,mag,mag_type,depth_km,tsunami
 2026-12-11 22:59:18,"234 km W of Adak, Alaska",3.3,ml,10.0,0
 2026-12-11 22:41:22,"60 km S of Glacier View, Alaska",2.6,ml,24.2,0
 2026-12-11 22:28:16,"236 km W of Adak, Alaska",3.3,ml,10.0,0
+2026-12-11 22:26:26,"235 km W of Adak, Alaska",4.7,ml,5.0,0
 2026-12-11 21:53:20,"13 km NW of Puerto Real, Puerto Rico",2.65,md,61.78,0
 2026-12-11 20:09:33,"15 km S of Susitna North, Alaska",3.0,ml,49.8,0
 2026-12-11 20:08:07,"5 km NW of Minto, Alaska",3.4,ml,1.4,0
@@ -447,55 +499,3 @@ time,place,mag,mag_type,depth_km,tsunami
 2026-12-10 05:19:12,"235 km WSW of Adak, Alaska",4.0,mb,5.679,0
 2026-12-10 05:09:48,"227 km NW of Port-Olry, Vanuatu",4.9,mww,10.0,0
 2026-12-10 05:03:48,"15 km ENE of Beluga, Alaska",2.8,ml,57.1,0
-2026-12-10 04:21:32,"89 km S of Sand Point, Alaska",2.7,ml,4.4,0
-2026-12-10 04:15:14,"54 km NNW of Petersville, Alaska",2.5,ml,124.7,0
-2026-12-10 04:07:10,"108 km SSE of False Pass, Alaska",2.6,ml,5.143,0
-2026-12-10 03:39:23,"29 km NW of Susitna, Alaska",3.4,ml,77.1,0
-2026-12-10 03:35:57,"54 km NE of Pedro Bay, Alaska",2.5,ml,152.3,0
-2026-12-10 03:09:35,"26 km WNW of Ludlow, CA",3.78,mw,1.61,0
-2026-12-10 02:56:47,"42 km SW of Sigli, Indonesia",4.5,mb,10.0,0
-2026-12-10 02:40:05,"21 km SE of Kasilof, Alaska",2.7,ml,57.3,0
-2026-12-10 02:07:37,"121 km WNW of Hihifo, Tonga",5.1,mb,273.043,0
-2026-12-10 02:06:39,"4 km S of Zarcero, Costa Rica",4.3,mb,69.076,0
-2026-12-10 01:36:53,"10 km ESE of Kasilof, Alaska",2.8,ml,51.1,0
-2026-12-10 00:17:23,"12 km SE of Kíssamos, Greece",4.5,mb,10.0,0
-2026-12-09 23:45:49,"Kermadec Islands, New Zealand",5.0,mb,10.0,0
-2026-12-09 23:35:04,"30 km ESE of Akhiok, Alaska",2.7,ml,34.3,0
-2026-12-09 22:35:01,"15 km S of Palaióchora, Greece",4.4,mb,52.253,0
-2026-12-09 22:28:35,"59 km W of Pizarro, Colombia",4.5,mb,10.0,0
-2026-12-09 22:08:32,"267 km ENE of Sola, Vanuatu",4.2,mb,662.493,0
-2026-12-09 21:41:44,"32 km S of Kimbe, Papua New Guinea",5.1,mww,97.338,0
-2026-12-09 21:04:01,"96 km SE of King Cove, Alaska",2.8,ml,9.255,0
-2026-12-09 20:44:32,"53 km N of Punta Cana, Dominican Republic",2.8,ml,7.942,0
-2026-12-09 20:40:26,"Rat Islands, Aleutian Islands, Alaska",3.4,ml,35.0,0
-2026-12-09 20:21:12,"80 km SSW of Lakatoro, Vanuatu",4.6,mb,10.0,0
-2026-12-09 19:25:23,"61 km S of Whites City, New Mexico",3.0,ml,6.0999,0
-2026-12-09 18:49:59,"71 km SSE of Adak, Alaska",2.6,ml,18.5,0
-2026-12-09 18:43:10,"47 km N of Karluk, Alaska",3.0,ml,81.1,0
-2026-12-09 18:22:57,"Rat Islands, Aleutian Islands, Alaska",3.4,ml,4.4,0
-2026-12-09 18:03:01,"Rat Islands, Aleutian Islands, Alaska",3.1,ml,10.0,0
-2026-12-09 18:01:23,"61 km SSW of Trenggalek, Indonesia",5.0,mb,64.449,0
-2026-12-09 17:58:42,"143 km WNW of Nikolski, Alaska",3.2,ml,1.1,0
-2026-12-09 17:56:56,"Rat Islands, Aleutian Islands, Alaska",4.6,mb,16.998,0
-2026-12-09 17:54:07,"282 km ESE of Attu Station, Alaska",3.2,ml,10.0,0
-2026-12-09 17:42:03,"Rat Islands, Aleutian Islands, Alaska",3.1,ml,7.79,0
-2026-12-09 17:39:38,"280 km SE of Attu Station, Alaska",3.4,ml,10.0,0
-2026-12-09 17:32:00,"79 km SE of Phek, India",4.6,mb,106.585,0
-2026-12-09 17:22:55,"Rat Islands, Aleutian Islands, Alaska",3.1,ml,8.245,0
-2026-12-09 17:17:37,"44 km SSE of Nikolski, Alaska",2.8,ml,10.0,0
-2026-12-09 17:01:41,"61 km SE of Akutan, Alaska",2.6,ml,54.2,0
-2026-12-09 16:47:26,southeast of the Loyalty Islands,4.5,mb,86.874,0
-2026-12-09 16:44:56,"76 km NE of Adak, Alaska",2.5,ml,151.6,0
-2026-12-09 16:32:04,"Rat Islands, Aleutian Islands, Alaska",2.8,ml,4.4,0
-2026-12-09 16:16:56,"299 km ESE of Attu Station, Alaska",3.1,ml,7.0,0
-2026-12-09 16:07:04,"22 km ENE of Calingasta, Argentina",4.5,mb,117.509,0
-2026-12-09 16:06:47,"4 km WSW of Colma, CA",3.37,ml,9.95,0
-2026-12-09 15:39:36,"62 km N of Charlotte Amalie, U.S. Virgin Islands",3.29,md,20.45,0
-2026-12-09 15:33:04,"274 km ESE of Attu Station, Alaska",3.1,ml,8.6,0
-2026-12-09 15:13:21,"96 km SE of King Cove, Alaska",2.7,ml,10.0,0
-2026-12-09 14:49:05,western Indian-Antarctic Ridge,5.9,mww,10.0,0
-2026-12-09 14:26:08,south of the Fiji Islands,4.5,mb,510.008,0
-2026-12-09 12:38:37,"285 km ESE of Attu Station, Alaska",3.1,ml,1.2,0
-2026-12-09 12:34:44,"Rat Islands, Aleutian Islands, Alaska",2.9,ml,7.2,0
-2026-12-09 12:03:12,"133 km SW of Bandar Lampung, Indonesia",4.5,mb,38.138,0
-2026-12-09 11:51:21,"22 km WNW of Four Mile Road, Alaska",3.4,ml,0.0,0

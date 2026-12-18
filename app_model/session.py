@@ -1,24 +1,30 @@
-from pathlib import Path
-
-from app_model.db import connect_database
-from app_model.records import count_records, load_csv
-from app_model.schema import create_user_table
-from app_model.users import migrate_users_file
-
-DATA_FOLDER = Path(__file__).parent / "DATA" /"users.txt"
+import streamlit as st
 
 
-if __name__ == "__main__":
-    conn = connect_database()
-    create_user_table(conn)
+def init_session():
+    st.session_state.setdefault("logged_in", False)
+    st.session_state.setdefault("username", None)
+    st.session_state.setdefault("role", None)
 
-    csv_file = DATA_FOLDER / "raw.csv"
-    if csv_file.exists():
-        load_csv(conn, csv_file)
-        print(f"Loaded {count_records(conn)} rows into the records table.")
-    else:
-        print("DATA/raw.csv not found - run fetch_data.py first.")
 
-    moved = migrate_users_file(conn, DATA_FOLDER / "users.txt")
-    print(f"Moved {moved} user(s) from users.txt into the users table.")
-    conn.close()
+def log_in(username, role):
+    st.session_state["logged_in"] = True
+    st.session_state["username"] = username
+    st.session_state["role"] = role
+
+
+def log_out():
+    st.session_state.clear()
+
+
+def require_login():
+    init_session()
+
+    if not st.session_state["logged_in"]:
+        st.warning("Please log in first. Open the main page.")
+        st.stop()
+
+    st.sidebar.write(
+        "Logged in as",
+        st.session_state["username"]
+    )
